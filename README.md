@@ -1,347 +1,283 @@
- 
-<div align="center">
+\<!--
+&#x20; RIZWANA ZAHOOR | GITHUB PROFILE README
+&#x20; Design: Midnight Navy | Teal | Violet
+\-->
 
-<img src="assets/hero-banner.svg" width="100%" alt="Rizwana Zahoor | Quality Engineering and AI Assurance"/>
+\<div align="center">
 
-<br/>
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:101D32,50:123B50,100:0D9488&height=180&section=header&text=Rizwana%20Zahoor&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=Principal%20Software%20Quality%20Engineer&descAlignY=65&descSize=19](https://capsule-render.vercel.app/api?type=rect\&color=0:101D32,50:123B50,100:0D9488\&height=180\&section=header\&text=Rizwana%20Zahoor\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=40\&desc=Principal%20Software%20Quality%20Engineer\&descAlignY=65\&descSize=19)" width="100%" />
 
-# RIZWANA ZAHOOR
+\<h3>Engineering Quality. Building Trustworthy AI Systems.\</h3>
 
-### Engineering Trust in Intelligent Systems.
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=14B8A6&center=true&vCenter=true&width=750&lines=AI+Quality+Engineering+%7C+Agentic+Systems+Assurance;LLM+%26+RAG+Evaluation+%7C+Data+Quality;Banking+%26+FinTech+%7C+Enterprise+Quality;13%2B+Years+of+Software+Quality+Engineering](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=17\&duration=3000\&pause=1000\&color=14B8A6\&center=true\&vCenter=true\&width=750\&lines=AI+Quality+Engineering+%7C+Agentic+Systems+Assurance;LLM+%26+RAG+Evaluation+%7C+Data+Quality;Banking+%26+FinTech+%7C+Enterprise+Quality;13%2B+Years+of+Software+Quality+Engineering)" alt="Professional focus" />
 
-**PRINCIPAL SOFTWARE QUALITY ENGINEER · AI QUALITY ENGINEERING · AGENTIC SYSTEMS ASSURANCE**
+\<br/>
 
-13+ Years in Quality Engineering | Banking & FinTech | Enterprise AI | Automation
+\<a href="[https://rizwana-zahoor-portfolio.vercel.app/](https://rizwana-zahoor-portfolio.vercel.app/)">\<img src="[https://img.shields.io/badge/Portfolio-0D9488?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-0D9488?style=for-the-badge\&logo=vercel\&logoColor=white)" />\</a>
+\<a href="[https://www.linkedin.com/in/rizwana-zahoor-principal-sqa/](https://www.linkedin.com/in/rizwana-zahoor-principal-sqa/)">\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a>
+\<a href="[https://rizwana-curriculum-vitae.vercel.app/](https://rizwana-curriculum-vitae.vercel.app/)">\<img src="[https://img.shields.io/badge/Interactive_CV-635BDB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Interactive_CV-635BDB?style=for-the-badge\&logo=vercel\&logoColor=white)" />\</a>
 
-<br/>
-
-<a href="https://rizwana-zahoor-portfolio.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-0D9488?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/rizwana-zahoor-principal-sqa/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://rizwana-curriculum-vitae.vercel.app/"><img src="https://img.shields.io/badge/INTERACTIVE_CV-5454A4?style=for-the-badge&logo=readme&logoColor=white"/></a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/QUALITY_LEADERSHIP-111827?style=flat-square"/>
-<img src="https://img.shields.io/badge/AI_ASSURANCE-111827?style=flat-square"/>
-<img src="https://img.shields.io/badge/BANKING_&_FINTECH-111827?style=flat-square"/>
-<img src="https://img.shields.io/badge/DUBAI_·_UAE-111827?style=flat-square"/>
-
-</div>
+\</div>
 
 ---
 
-## THE ENGINEERING PERSPECTIVE
+## 👩‍💻 About Me
 
-I build and assure reliable software and AI-enabled systems, combining 13+ years of Quality Engineering experience with hands-on engineering across automation, API quality, LLM/RAG evaluation, agent workflows, data validation and release risk.
+**Principal Software Quality Engineer | 13+ Years of Experience**
 
-My work focuses on a critical engineering question:
+I bring together strategic Quality Engineering leadership and hands-on technical execution to build reliable software and AI-enabled systems.
 
-**How do we establish that an intelligent system is not only functional, but reliable, controlled, explainable and safe to operate?**
+My work spans Banking & FinTech, Healthcare, Enterprise Platforms and SaaS, with a growing focus on AI-native Quality Engineering and Agentic Systems Assurance.
 
-I approach this through risk-based quality strategy, deterministic validation, evidence-driven AI evaluation, controlled tool execution and measurable release confidence.
-
-<table>
-<tr>
-<td width="33%" align="center">
-
-### 13+
-
-**YEARS**
-
-Quality Engineering
-
-</td>
-<td width="33%" align="center">
-
-### AI / RAG
-
-**ASSURANCE**
-
-Evaluation & Validation
-
-</td>
-<td width="33%" align="center">
-
-### END-TO-END
-
-**QUALITY**
-
-Engineering & Reliability
-
-</td>
-</tr>
-</table>
+| **My Focus**              | **What I Deliver**                                   |
+| :------------------------ | :--------------------------------------------------- |
+| 🧠 AI Quality Engineering | LLM, RAG and agent evaluation                        |
+| 🛡️ AI Assurance          | Groundedness, guardrails, permissions and validation |
+| ⚙️ Quality Engineering    | Risk-based strategy and release confidence           |
+| 🔗 Automation Engineering | Playwright, API testing and CI workflows             |
+| 📊 Data Quality           | Integrity, deterministic checks and audit evidence   |
 
 ---
 
-# SELECTED ENGINEERING WORK
+## 🚀 Featured Projects
 
-<sub>01 — 04 &nbsp; / &nbsp; AI SYSTEMS · QUALITY INTELLIGENCE · ENGINEERING</sub>
+\<p align="center">
+&#x20; \<b>From intelligent agents to independently validated decisions.\</b>
+\</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 🥇 01 | Crypto Watch Agent
 
-<img src="assets/crypto-watch-preview.png" width="100%" alt="Crypto Watch Agent preview"/>
+**Agentic Market Intelligence · Data Quality · Independent Review**
 
-### 01 / CRYPTO WATCH AGENT
+\<a href="[https://github.com/rizwana-qa/crypto-watch-agent](https://github.com/rizwana-qa/crypto-watch-agent)">
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat\&logo=python\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Agentic_AI-0D9488?style=flat](https://img.shields.io/badge/Agentic_AI-0D9488?style=flat)"/>
+&#x20; \<img src="[https://img.shields.io/badge/RAG-635BDB?style=flat](https://img.shields.io/badge/RAG-635BDB?style=flat)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Quality_Controls-1D6F42?style=flat](https://img.shields.io/badge/Quality_Controls-1D6F42?style=flat)"/>
+\</a>
 
-**Controlled Agentic AI & Market Data Quality**
+A controlled AI market-intelligence system for BTC, ETH and XRP, combining Kraken data, deterministic analytics, agent workflows and evidence-based reporting.
 
-A market-intelligence system combining deterministic financial calculations, agent-based analysis, independent review and evidence validation.
+**Key Engineering Highlights**
 
-**ENGINEERING HIGHLIGHTS**
+- 🧠 **Agent Architecture:** Tool calling, planning and independent reviewer experiments.
+- 📊 **Deterministic Analytics:** Python calculates volatility, drawdown, moving-average distance and historical rankings.
+- 🛡️ **Quality Gate:** Threshold checks, missed-breach validation, source integrity and duplicate-alert prevention.
+- 📦 **Data Exports:** CSV exports, 87-column market-feature dataset and data dictionary.
+- 🔍 **Data Auditing:** Cross-source price comparison and data-quality checks.
+- 📈 **Executive Reporting:** HTML reports, email workflow and local RAG-based project knowledge interface.
 
-- Agent tool-calling, planning and independent review.
-- Deterministic market calculations and threshold enforcement.
-- Data freshness, source integrity and missed-breach detection.
-- Fail-closed delivery and refusal controls.
-- Executive HTML reporting and local RAG-based Ask interface.
-- Data exports and independent data-quality auditing.
+**Design Principle:** AI interprets. Code calculates. Deterministic validation controls the outcome.
 
-**VERIFICATION EVIDENCE**
-
-1,036 offline Python tests and 63 Apps Script mock tests reported locally on 1 December 2026. GitHub Actions also passed its documented 15 offline test steps.
-
-<sub>Live model review and some external integrations remain unverified.</sub>
-
-**CORE PRINCIPLE**
-
-AI interprets. Code calculates. Validation controls.
-
-[EXPLORE REPOSITORY](https://github.com/rizwana-qa/crypto-watch-agent)
-
-</td>
-<td width="50%" valign="top">
-
-<img src="assets/contextiq-preview.png" width="100%" alt="ContextIQ preview"/>
-
-### 02 / CONTEXTIQ
-
-**Context-Driven HR Policy Intelligence & Agentic RAG**
-
-A local-first HR leave-policy assistant combining evidence-based policy retrieval with a controlled agent for employee leave-record questions.
-
-**ENGINEERING HIGHLIGHTS**
-
-- BM25 retrieval across 42 policy clauses.
-- Topic and synonym expansion without embeddings.
-- Rule-based answer, clarification and refusal gate.
-- Optional AI wording with deterministic policy-text fallback.
-- Bounded agent with registered tools and read-only SQLite queries.
-- Employee-scoped data access and input controls.
-- Deterministic notice planning and session restrictions.
-
-**VERIFICATION EVIDENCE**
-
-357 tests reported in the repository README, with zero failures in the documented run. Latest evaluation set: 14/23 passed.
-
-<sub>Local demonstration, not production HR software. Live AI chat remains untested. Evaluation uses a small sample policy.</sub>
-
-**CORE PRINCIPLE**
-
-Retrieve with evidence. Answer within boundaries. Abstain when necessary.
-
-[EXPLORE REPOSITORY](ADD_CONTEXTIQ_REPOSITORY_URL)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<img src="assets/release-risk-preview.png" width="100%" alt="AI QA Release Risk Agent preview"/>
-
-### 03 / AI QA RELEASE RISK AGENT
-
-**Quality Intelligence & Release Decision Support**
-
-An AI-assisted quality engineering workflow designed to analyse release context, requirements, testing evidence, known defects and risk signals.
-
-**ENGINEERING HIGHLIGHTS**
-
-- Requirement and acceptance-criteria analysis.
-- Risk-based test strategy and coverage assessment.
-- Missing evidence and defect risk identification.
-- AI-assisted quality assessment.
-- Deterministic validation and release readiness controls.
-- Structured release decision support.
-
-**CORE PRINCIPLE**
-
-Release confidence must be evidence-based, not generated by opinion.
-
-[LIVE DEMO](https://ai-qa-release-risk-agent.vercel.app/) · [SOURCE REPOSITORY](ADD_SOURCE_REPOSITORY_URL)
-
-</td>
-<td width="50%" valign="top">
-
-<img src="assets/ai-quality-playbook-preview.png" width="100%" alt="AI Testing and Quality Engineering Playbook preview"/>
-
-### 04 / AI TESTING & QUALITY ENGINEERING PLAYBOOK
-
-**Enterprise AI Testing & Assurance Reference**
-
-A practical multi-volume reference covering modern AI testing and quality engineering.
-
-**ENGINEERING COVERAGE**
-
-- LLM and generative AI evaluation.
-- RAG retrieval and response validation.
-- Agent workflow and tool-use testing.
-- Prompt injection and security controls.
-- Performance and observability.
-- Data quality and responsible AI.
-- Enterprise AI quality governance.
-
-**CORE PRINCIPLE**
-
-Make AI quality measurable, repeatable and operationally meaningful.
-
-[EXPLORE PLAYBOOK](https://github.com/rizwana-qa/AI-Testing-Quality-Engineering-Playbook)
-
-</td>
-</tr>
-</table>
+\<a href="[https://github.com/rizwana-qa/crypto-watch-agent](https://github.com/rizwana-qa/crypto-watch-agent)">\<img src="[https://img.shields.io/badge/EXPLORE_CRYPTO_WATCH-101D32?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_CRYPTO_WATCH-101D32?style=for-the-badge\&logo=github\&logoColor=white)"/>\</a>
 
 ---
 
-## SOFTWARE QUALITY ENGINEERING
+### 🥈 02 | ContextIQ Agentic RAG
 
-### 05 / PLAYWRIGHT AUTOMATION FRAMEWORK
+**Context Intelligence · Grounded Retrieval · Controlled Agent Workflows**
 
-**Maintainable UI & API Test Automation**
+\<a href="[https://github.com/rizwana-qa/contextiq-agentic-rag](https://github.com/rizwana-qa/contextiq-agentic-rag)">
+&#x20; \<img src="[https://img.shields.io/badge/RAG-BM25-0D9488?style=flat](https://img.shields.io/badge/RAG-BM25-0D9488?style=flat)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Agentic_Workflow-635BDB?style=flat](https://img.shields.io/badge/Agentic_Workflow-635BDB?style=flat)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Guardrails-1D6F42?style=flat](https://img.shields.io/badge/Guardrails-1D6F42?style=flat)"/>
+&#x20; \<img src="[https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=flat\&logo=sqlite\&logoColor=white)"/>
+\</a>
 
-A reusable automation framework demonstrating practical automation architecture and quality validation.
+A context-aware HR policy intelligence assistant demonstrating evidence-grounded retrieval, bounded agent tools and employee-data protection.
 
-- Playwright UI and API testing.
-- JavaScript / TypeScript automation.
-- Fixture-based architecture.
-- Reusable payload factories and test data.
-- Response-time thresholds and validation.
-- Database cleanup patterns and maintainable test utilities.
+**Key Engineering Highlights**
 
-[EXPLORE FRAMEWORK](https://github.com/rizwana-qa/playwright-ui-automation-framework)
+- 🔎 **Retrieval Engineering:** BM25 across 42 policy clauses with topic and synonym expansion.
+- 🎯 **Context Validation:** Rule-based answer, clarification and refusal decisions.
+- 🤖 **Agentic Tools:** Policy search, read-only SQLite queries and deterministic notice planning.
+- 🛡️ **AI Guardrails:** Nine response validation checks and deterministic fallback.
+- 🔐 **Data Protection:** Employee-scoped access and restrictions on unauthorized queries and record changes.
+- 🧪 **Evaluation:** Retrieval experiments, documented failure cases and 357 reported tests.
 
-### 06 / PROFESSIONAL DIGITAL PRESENCE
+**Design Principle:** Relevant evidence first. Grounded answers always. Controlled actions only.
 
-**Interactive CV & Engineering Portfolio**
+\<a href="[https://github.com/rizwana-qa/contextiq-agentic-rag](https://github.com/rizwana-qa/contextiq-agentic-rag)">\<img src="[https://img.shields.io/badge/EXPLORE_CONTEXTIQ-101D32?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_CONTEXTIQ-101D32?style=for-the-badge\&logo=github\&logoColor=white)"/>\</a>
 
-- [Interactive CV Dashboard](https://rizwana-curriculum-vitae.vercel.app/)
-- [Professional Portfolio](https://rizwana-zahoor-portfolio.vercel.app/)
-
----
-
-# ENGINEERING CAPABILITIES
-
-<table>
-<tr>
-<th align="left">AI SYSTEMS ASSURANCE</th>
-<th align="left">QUALITY ENGINEERING</th>
-</tr>
-<tr>
-<td valign="top">
-
-- LLM Evaluation
-- RAG Validation
-- Groundedness & Hallucination Controls
-- Retrieval Quality
-- Agent Orchestration
-- Tool-Use Correctness
-- Refusal Behaviour
-- Prompt Injection Testing
-- Guardrails & Permissions
-- AI Workflow Evaluation
-
-</td>
-<td valign="top">
-
-- Quality Strategy & Leadership
-- Risk-Based Test Planning
-- Functional & Integration Testing
-- API Automation
-- Test Architecture
-- Regression Testing
-- Release Readiness
-- Data Integrity
-- Defect Analysis
-- Quality Gates
-
-</td>
-</tr>
-</table>
+\<sub>Note: ContextIQ is a local demonstration, not a production HR service. Its documented live AI chat path remains untested; evaluation results and limitations are available in the repository.\</sub>
 
 ---
 
-# TECHNICAL TOOLKIT
+### 🥉 03 | AI QA Release Risk Agent
 
-<sub>TEST AUTOMATION & DEVELOPMENT</sub>
+**AI-Assisted Quality Decision Support**
 
-<p>
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-</p>
+An AI-assisted QA solution for release risk assessment, intelligent test strategy and evidence-based release-readiness decisions.
 
-<sub>AI & WORKFLOW ENGINEERING</sub>
+- 🎯 Release context and known-defect analysis.
+- 🧪 Testing evidence and risk identification.
+- 🛡️ Quality decision support.
 
-<p>
-<img src="https://img.shields.io/badge/LLM_&_RAG-6B5B95?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI_Agents-0D9488?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MCP-334155?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
-</p>
-
-<sub>DATA, DELIVERY & OBSERVABILITY</sub>
-
-<p>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</p>
+\<a href="[https://ai-qa-release-risk-agent.vercel.app/](https://ai-qa-release-risk-agent.vercel.app/)">\<img src="[https://img.shields.io/badge/OPEN_LIVE_DEMO-0D9488?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/OPEN_LIVE_DEMO-0D9488?style=for-the-badge\&logo=vercel\&logoColor=white)"/>\</a>
 
 ---
 
-# ENGINEERING PHILOSOPHY
+### 📚 04 | AI Testing & Quality Engineering Playbook
 
-| PRINCIPLE | ENGINEERING APPLICATION |
-|---|---|
-| Evidence over assumptions | Traceable requirements, results and verifiable outputs |
-| Deterministic controls | Code-based calculations, explicit rules and quality gates |
-| AI with boundaries | Tool permissions, input screening and controlled execution |
-| Risk before volume | Prioritised testing based on business impact |
-| Independent validation | Separate evaluation and review of AI-generated outputs |
-| Quality throughout delivery | Continuous testing, observability and release confidence |
+**Three-Volume Practical Quality Engineering Framework**
 
----
+A structured reference covering:
 
-# PROFESSIONAL CREDENTIALS
+- LLM & Generative AI Testing
+- RAG Evaluation & Retrieval Quality
+- AI Agent & Agentic Workflow Testing
+- AI Security & Responsible AI
+- Performance & Observability
+- Data Quality & Enterprise AI Assurance
 
-- One Million Prompts (OMP)
-- Anthropic Claude Code 101
-- Introduction to Model Context Protocol
-- Claude Code in Action
-- Scrum Fundamentals Certified (SFC)
+\<a href="[https://github.com/rizwana-qa/AI-Testing-Quality-Engineering-Playbook](https://github.com/rizwana-qa/AI-Testing-Quality-Engineering-Playbook)">\<img src="[https://img.shields.io/badge/EXPLORE_PLAYBOOK-101D32?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_PLAYBOOK-101D32?style=for-the-badge\&logo=github\&logoColor=white)"/>\</a>
 
 ---
 
-<div align="center">
+## ⚙️ Additional Engineering Projects
 
-# BUILDING QUALITY INTO INTELLIGENT SYSTEMS
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-**QUALITY LEADERSHIP · AI ASSURANCE · ENTERPRISE RELIABILITY**
+### 🤖 Zero Human Touch Pipeline
 
-<br/>
+Jira-triggered experimental agentic QA workflow.
 
-<a href="https://rizwana-zahoor-portfolio.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE_MY_WORK-0D9488?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/rizwana-zahoor-principal-sqa/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+- Claude API application generation
+- Playwright test execution
+- Vercel deployment
+- HTML/PDF reporting
+- Jira workflow updates
 
-<br/>
+\</td>
+\<td width="50%" valign="top">
 
-*Quality is not a phase. It is an engineered control system.*
+### 🔬 AI Test Case Generator
 
-</div>
+n8n-based intelligent test-design workflow.
+
+- Claude API integration
+- Jira/Linear integration
+- User-story analysis
+- Structured test-case generation
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### 📡 Playwright API Automation
+
+Reusable UI/API automation framework.
+
+- Fixture-based architecture
+- BaseSOM patterns
+- Payload factories
+- Response-time thresholds
+- Database cleanup
+
+\<a href="[https://github.com/rizwana-qa/playwright-ui-automation-framework](https://github.com/rizwana-qa/playwright-ui-automation-framework)">View Repository →\</a>
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🎯 Interactive CV Dashboard
+
+Interactive professional skills and experience dashboard.
+
+\<a href="[https://rizwana-curriculum-vitae.vercel.app/](https://rizwana-curriculum-vitae.vercel.app/)">View Live CV →\</a>
+
+\</td>
+\</tr>
+\<tr>
+\<td colspan="2" align="center">
+
+### 🌐 Personal Portfolio Website
+
+Professional portfolio featuring experience, projects, certifications and awards.
+
+\<a href="[https://rizwana-zahoor-portfolio.vercel.app/](https://rizwana-zahoor-portfolio.vercel.app/)">Visit Portfolio →\</a>
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## 🧠 Core Competencies
+
+| Capability                | Expertise                                                            |
+| :------------------------ | :------------------------------------------------------------------- |
+| 🏗️ Quality Leadership    | Test strategy, risk analysis, quality governance, release readiness  |
+| 🤖 AI Quality Engineering | LLM evaluation, hallucination controls, groundedness, RAG validation |
+| 🔗 Agentic AI Assurance   | Tool-use correctness, orchestration, permissions, guardrails         |
+| 🧪 Test Automation        | Playwright, JavaScript, TypeScript, UI and API testing               |
+| 📊 Data & API Quality     | Integrity checks, schema validation, deterministic verification      |
+| ⚙️ Delivery & Reliability | CI/CD, GitHub Actions, reporting, defect analysis                    |
+
+## 🏦 Industry Experience
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/BANKING-003B70?style=for-the-badge](https://img.shields.io/badge/BANKING-003B70?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/FINTECH-0D9488?style=for-the-badge](https://img.shields.io/badge/FINTECH-0D9488?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/HEALTHCARE-168AAD?style=for-the-badge](https://img.shields.io/badge/HEALTHCARE-168AAD?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/ENTERPRISE_SAAS-635BDB?style=for-the-badge](https://img.shields.io/badge/ENTERPRISE_SAAS-635BDB?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/DIGITAL_PLATFORMS-475569?style=for-the-badge](https://img.shields.io/badge/DIGITAL_PLATFORMS-475569?style=for-the-badge)"/>
+\</p>
+
+---
+
+## 🛠️ Technology Stack
+
+\<div align="center">
+
+### Automation & Programming
+
+\<a href="[https://skillicons.dev](https://skillicons.dev)">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,ts,nodejs,playwright,postgres,git,github&theme=dark](https://skillicons.dev/icons?i=python,js,ts,nodejs,playwright,postgres,git,github\&theme=dark)" />
+\</a>
+
+### AI & Workflow Engineering
+
+\<img src="[https://img.shields.io/badge/LLM\_&\_RAG-635BDB?style=for-the-badge](https://img.shields.io/badge/LLM_&_RAG-635BDB?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/MCP-0D9488?style=for-the-badge](https://img.shields.io/badge/MCP-0D9488?style=for-the-badge)"/>
+
+### Delivery & Observability
+
+\<a href="[https://skillicons.dev](https://skillicons.dev)">
+&#x20; \<img src="[https://skillicons.dev/icons?i=githubactions,vercel,postgres,vscode&theme=dark](https://skillicons.dev/icons?i=githubactions,vercel,postgres,vscode\&theme=dark)" />
+\</a>
+
+\<img src="[https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white](https://img.shields.io/badge/Jira-0052CC?style=flat\&logo=jira\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Kibana-005571?style=flat&logo=elastic&logoColor=white](https://img.shields.io/badge/Kibana-005571?style=flat\&logo=elastic\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/AWS_CloudWatch-FF9900?style=flat&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS_CloudWatch-FF9900?style=flat\&logo=amazonaws\&logoColor=white)"/>
+
+\</div>
+
+---
+
+## 🎓 Certifications
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/One_Million_Prompts-0D9488?style=flat](https://img.shields.io/badge/One_Million_Prompts-0D9488?style=flat)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Claude_Code_101-D97757?style=flat](https://img.shields.io/badge/Claude_Code_101-D97757?style=flat)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Model_Context_Protocol-635BDB?style=flat](https://img.shields.io/badge/Model_Context_Protocol-635BDB?style=flat)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Claude_Code_in_Action-D97757?style=flat](https://img.shields.io/badge/Claude_Code_in_Action-D97757?style=flat)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Scrum_Fundamentals-0052CC?style=flat](https://img.shields.io/badge/Scrum_Fundamentals-0052CC?style=flat)"/>
+\</p>
+
+---
+
+\<div align="center">
+
+\<h3>Let's Build Quality Into Intelligent Systems.\</h3>
+
+\<a href="[https://www.linkedin.com/in/rizwana-zahoor-principal-sqa/](https://www.linkedin.com/in/rizwana-zahoor-principal-sqa/)">
+&#x20; \<img src="[https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+
+\<br/>\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0D9488,100:101D32&height=85&section=footer&text=Quality%20is%20an%20Engineered%20Control%20System&fontSize=19&fontColor=FFFFFF&fontAlignY=55](https://capsule-render.vercel.app/api?type=rect\&color=0:0D9488,100:101D32\&height=85\&section=footer\&text=Quality%20is%20an%20Engineered%20Control%20System\&fontSize=19\&fontColor=FFFFFF\&fontAlignY=55)" width="100%"/>
+
+\</div>
